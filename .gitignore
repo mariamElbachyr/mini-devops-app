@@ -1,0 +1,14 @@
+# Maven build output
+target/
+
+# IDE & OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Environment & Terraform state (ne jamais committer !)
+.env
+*.tfstate
+*.tfstate.*
+.terraform/
